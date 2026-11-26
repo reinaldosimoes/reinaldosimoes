@@ -1,9 +1,10 @@
 <h1>Hi, I'm Reinaldo</h1>
 
 <p>
-  Staff Software Engineer in New York City with 9+ years of experience architecting scalable, high-performance web applications. My focus is on clean code, system optimization, and cross-functional leadership to deliver software that feels great to use.
-  <br/>
-  When I'm not coding, I'm usually out with my camera as an avid photographer.
+  Staff Software Engineer in NYC. I build apps for everyday life, care about thoughtful design, and make complex things simple. Also a photographer.
+</p>
 
+<p>
   Visit my website - <a href="https://reinaldo.pt?utm_source=github" target="_blank">reinaldo.pt</a>
 </p>
+
